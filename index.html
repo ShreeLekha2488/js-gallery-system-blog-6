@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>js-gallery-system</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- LEFT -->
+  <div class="side" onclick="prev()">
+    <img id="leftImg">
+    <div class="icon" id="leftIcon"></div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <img id="mainImg">
+    <div class="icon" id="mainIcon"></div>
+  </div>
+
+  <!-- RIGHT 1 -->
+  <div class="side" onclick="next()">
+    <img id="rightImg1">
+    <div class="icon" id="rightIcon1"></div>
+  </div>
+
+  <!-- RIGHT 2 -->
+  <div class="side" onclick="next()">
+    <img id="rightImg2">
+    <div class="icon" id="rightIcon2"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
